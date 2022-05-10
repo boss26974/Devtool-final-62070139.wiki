@@ -26,6 +26,14 @@ Case No 2. search Fail เป็น test case ที่จะทดสอบก�
 
 project management tool
 
+ในส่วนของ project management tool ที่เลือกใช้ในการกำหนด task ที่ต้องทำใน project นี้ เราได้เลือก trello มาใช้ในการแบ่ง task ต่างๆ
+
+
+
+Link of trello : https://trello.com/b/WYsEEMiu/devtoolfinal62070139
+
+
+
 
 
 

@@ -24,6 +24,8 @@ Case No 1. search success เป็น test case ที่จะทดสอบ�
 
 Case No 2. search Fail เป็น test case ที่จะทดสอบการกรอกข้อมูลค้นหาหลักสูตรที่ไม่ตรงกับหลักสูตรใดๆเลยในระบบ โดยคาดหวังว่าจะไม่มีผลการค้นหาใดๆแสดงขึ้นมาในหน้าเว็บไซต์
 
+project management tool
+
 
 
 

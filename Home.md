@@ -1,6 +1,6 @@
-ฟีเจอร์ที่เลือกทำ : การค้นหาหลักสูตรในระดับปริญญาเอก
+# ฟีเจอร์ที่เลือกทำ : การค้นหาหลักสูตรในระดับปริญญาเอก
 
-User Flow
+## User Flow
 
 ![](https://github.com/boss26974/Devtool-final-62070139/blob/main/1.png)
 
@@ -9,12 +9,12 @@ user flow ของการค้นหาหลักสูตรในระ�
 2. ทำการกรอกข้อมูลการค้นหาหลักสูตรที่ต้องการ
 3. หน้าเว็บไซต์ทำการแสดงผลการค้นหาตามที่ผู้ใช้ต้องการ
 
-UI Flow
+## UI Flow
 
 ในฟีเจอร์การค้นหาหลักสูตรในระดับปริญญาเอก จะมีหน้า UI ที่เกี่ยวข้องอยู่ทั้งหมดเพียง 1 หน้า ได้แก่
 1. หน้าค้นหาหลักสูตรปริญญาเอก ใช้ในการค้นหาหลักสูตรปริญญาเอกตามความต้องการของผู้ใช้
 
-Acceptance Test
+## Acceptance Test
 
 ![](https://github.com/boss26974/Devtool-final-62070139/blob/main/2.png)
 
@@ -24,11 +24,11 @@ Case No 1. search success เป็น test case ที่จะทดสอบ�
 
 Case No 2. search Fail เป็น test case ที่จะทดสอบการกรอกข้อมูลค้นหาหลักสูตรที่ไม่ตรงกับหลักสูตรใดๆเลยในระบบ โดยคาดหวังว่าจะไม่มีผลการค้นหาใดๆแสดงขึ้นมาในหน้าเว็บไซต์
 
-project management tool
+## project management tool
 
 ในส่วนของ project management tool ที่เลือกใช้ในการกำหนด task ที่ต้องทำใน project นี้ เราได้เลือก trello มาใช้ในการแบ่ง task ต่างๆ
 
-
+![](https://github.com/boss26974/Devtool-final-62070139/blob/main/3.png)
 
 Link of trello : https://trello.com/b/WYsEEMiu/devtoolfinal62070139
 
